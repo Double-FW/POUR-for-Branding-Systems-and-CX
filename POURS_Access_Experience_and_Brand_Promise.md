@@ -28,8 +28,6 @@ These are related, but none proves the others. A participant can feel reassured 
 
 ## The five emotional descriptions
 
-The following passages are retained verbatim from the original essay. Their functional lines are illustrations, not complete definitions or conformance tests. Their emotional language expresses intended qualities, not feelings that a designer can assign to every user. In particular, “all assistive technologies” expresses an aspiration; evidence must identify the combinations actually tested and the remaining gaps.
-
 **Feeling Seen (was Perceivable)**
 - Functional: Content exists in alternative formats.
 - Emotional: No one scans the room and realises they're missing half the conversation. Users experience belonging, the world feels open to them, not gated behind a format they can't access.
