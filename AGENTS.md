@@ -38,3 +38,7 @@ Keep the MIT LICENSE unchanged unless an authorised rights decision changes it. 
 Review the explicit approved list in `huggingface/export-config.json`; never automatically export every repository file. Required guides and licence must be present. The original essay and YAML are complete-document only. Keep exact source text, provenance, context pointers and proposal status in exports. Run the tests and a local export after content/export changes; these checks do not establish live publication or legal/brand validity.
 
 Do not change dataset identity, publication scope, repository visibility or token permissions as a side effect of content work. Confirm actual publication through the workflow result and destination revision after approved source changes reach the default branch.
+
+## Agentic experience
+
+For agentic adaptation, brand expression, autonomy and comparable experience, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. When an agent adapts an experience, investigate which qualities people value, what adaptation changes and whether people can choose what works for them. Preserve the repository's canonical framework and research evidence. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
