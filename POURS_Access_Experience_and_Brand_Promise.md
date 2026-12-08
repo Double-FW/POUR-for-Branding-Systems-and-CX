@@ -33,7 +33,7 @@ These are related, but none proves the others. A participant can feel reassured 
 - Emotional: No one scans the room and realises they're missing half the conversation. Users experience belonging, the world feels open to them, not gated behind a format they can't access.
 
 **Feeling Capable (was Operable)**
-- Functional: All functionality is available via keyboard.
+- Functional: All functionality is available via keyboard, point + click, touchscreen or voice control.
 - Emotional: Users experience agency. They don't hit invisible walls or feel like the system is working against them. Every action they intend produces a result. The interface whispers: you can do this.
 
 **Feeling Confident (was Understandable)**
