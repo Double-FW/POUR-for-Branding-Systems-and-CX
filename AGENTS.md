@@ -15,7 +15,7 @@ This repository contains a proposed Double FW POURS framework for access, experi
 - WCAG has four POUR principles. Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA satisfaction requirement.
 - Accessibility and usability overlap. Conformance does not establish satisfactory experience or a delivered brand promise.
 - Keep observed functional access, experience outcomes, participant accounts and interpretations distinct. Never infer a person’s feelings from technical results, behaviour or disability labels.
-- Preserve the five canonical functional/emotional passages verbatim. Their rhetorical statements express aspirations, not universal guarantees; state actual tested conditions separately.
+- Preserve the five current canonical functional/emotional passages verbatim unless an explicit editorial decision is documented and the regression test updated. The historical essay remains unchanged; the current Feeling Capable functional line intentionally includes keyboard, point + click, touchscreen and voice control. Their rhetorical statements express aspirations, not universal guarantees; state actual tested conditions separately.
 - A complaint can identify a barrier or unmet need. No complaints is not evidence of satisfaction, and satisfaction cannot erase non-conformity.
 - EAA Annex I mappings are selective and conditional. Verify scope, exact source, national law and responsible review before legal conclusions. Preserve CP and IDSO identities in related repositories; local SX categories are not statutory clauses.
 

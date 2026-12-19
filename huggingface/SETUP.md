@@ -21,7 +21,7 @@ This update uses the existing repository, destination and HF_TOKEN secret. Do no
 
 The approved list now contains README, AGENTS, the original essay, policies and all five current guides. Every source and LICENSE is required. YAML and the historical essay are complete-document only; current Markdown guides also produce exact section records. Dataset views overlap.
 
-Run checks from the repository root after committing source changes:
+The PR validation workflow installs the pinned dependencies, runs the tests and builds an export without a token or a publication step. Run the same checks locally from the repository root after committing source changes:
 
 ```bash
 python -m pip install -r huggingface/requirements.txt
