@@ -1,4 +1,5 @@
 """Faithful export and guarded publication tests with no live dataset writes."""
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -96,13 +97,28 @@ class POURSyncTests(unittest.TestCase):
         self.assertIn('not WCAG amendments',row['interpretation_notice'])
         self.assertIn(exporter.ARTICLE,row['required_context_paths'])
 
-    def test_canonical_emotional_passages_match_unchanged_legacy(self):
+    def test_historical_essay_remains_unchanged(self):
+        # Historical source bytes at inspected main 161b43755020636aa289fa2a63f808c250427baf.
+        historical = self.git('show', 'HEAD:' + exporter.LEGACY_ARTICLE)
+        self.assertEqual(hashlib.sha256(historical).hexdigest(),
+                         '650724349a0eba391382de8231c1769434f4d437fe211fc2c021fc2a64fe1f93')
+
+    def test_canonical_emotional_passages_preserve_documented_multimodal_amendment(self):
         import re
-        pattern = r'\*\*Feeling (?:Seen|Capable|Confident|Safe|Valued).*?\n- Functional: [^\n]+\n- Emotional: [^\n]+'
-        original = re.findall(pattern, self.git('show', 'HEAD:' + exporter.LEGACY_ARTICLE).decode())
-        current = re.findall(pattern, self.git('show', 'HEAD:' + exporter.ARTICLE).decode())
+        pattern = r'^\*\*Feeling (?:Seen|Capable|Confident|Safe|Valued)[^\n]*\n- Functional: [^\n]+\n- Emotional: [^\n]+'
+        original = re.findall(pattern, self.git('show', 'HEAD:' + exporter.LEGACY_ARTICLE).decode(), re.M)
+        current = re.findall(pattern, self.git('show', 'HEAD:' + exporter.ARTICLE).decode(), re.M)
         self.assertEqual(len(original), 5)
-        self.assertEqual(current, original)
+        self.assertEqual(len(current), 5)
+        self.assertTrue(original[1].startswith('**Feeling Capable (was Operable)**\n'))
+        # Only the documented functional line changed; all five emotional lines and
+        # the other four functional lines must still match the historical source.
+        old_line = '- Functional: All functionality is available via keyboard.\n'
+        new_line = '- Functional: All functionality is available via keyboard, point + click, touchscreen or voice control.\n'
+        self.assertEqual(original[1].count(old_line), 1)
+        expected = original.copy()
+        expected[1] = expected[1].replace(old_line, new_line, 1)
+        self.assertEqual(current, expected)
 
     def test_all_five_guides_export_with_draft_status_and_context(self):
         self.build()

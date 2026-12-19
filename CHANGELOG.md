@@ -1,5 +1,10 @@
 # Change log
 
+## Maintenance — 19 December 2026
+
+- Record the intentional Feeling Capable functional amendment made in commit `0b6a6998f9c05edcf6f883bced334f178148c6f7`: the current guide includes keyboard, point + click, touchscreen and voice control. Retain the historical essay unchanged and preserve the other functional and all emotional lines.
+- Correct the regression test to protect the documented amendment and the exact historical essay bytes. Add a PR-only, non-publishing validation workflow using the existing pinned dependencies. No change to publication destination, schedule, tokens or export scope.
+
 ## 2.0.0 — 15 November 2026
 
 - Add five draft guides connecting functional access, satisfactory outcomes and emotional brand experience.

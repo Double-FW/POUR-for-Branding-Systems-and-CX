@@ -16,7 +16,7 @@ WCAG continues to have four POUR principles. Accessibility and usability overlap
 
 | Document | Purpose |
 | --- | --- |
-| [1. Access, experience and brand promise](POURS_Access_Experience_and_Brand_Promise.md) | The framework and the five emotional passages, retained verbatim |
+| [1. Access, experience and brand promise](POURS_Access_Experience_and_Brand_Promise.md) | The framework and five emotional passages, including the documented multimodal Feeling Capable amendment |
 | [2. Satisfactory customer experience outcomes](Satisfactory_Customer_Experience_Outcomes.md) | Navigation, completion, time/effort, choice, content, engagement, recovery and dignity; Cognitive UX connections |
 | [3. Brand values and inclusive experience research](Brand_Values_and_Inclusive_Experience_Research.md) | Turn actual brand values into testable commitments and accessible research |
 | [4. POURS and EAA Annex I](POURS_and_EAA_Annex_I_Mapping.md) | Selective functional/emotional mapping with explicit legal boundaries |
