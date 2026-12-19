@@ -77,7 +77,7 @@ An organisation cannot compensate for exclusion by changing the language of its 
 | --- | --- | --- |
 | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Comprehension, recognition, interruption recovery, feedback and control | Preserve its CP01–CP10 identities; do not infer diagnoses |
 | [EAA approach: customer outcomes and research](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) | Outcomes across tasks, contexts, dignity and satisfaction | Its IDSO outcomes are organisational guidance, not statutory clauses |
-| [Synchronistic Design](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model) | Connect intent and promises to context, action and feedback | A model of coordination is not proof of a delivered promise |
+| [Design Thinking: synchronistic operating cycle (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md) | Connect intent and promises to context, action and feedback | A model of coordination is not proof of a delivered promise |
 | [Accessibility Programme Runbooks](https://github.com/Double-FW/Accessibility_Programme_Runbooks) | Link design and brand systems to service ownership and corrective work | Local adoption, people and decision rights need confirmation |
 | [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Participation, dignity, privacy and minimum necessary data | Do not publish raw participant or complaint records as training data |
 
