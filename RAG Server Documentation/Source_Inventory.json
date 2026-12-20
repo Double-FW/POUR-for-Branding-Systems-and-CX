@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+  "source_revision": "baa27a706145e443eb10b43c280fc587724f08c4",
+  "source_count": 6,
+  "selection": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records.",
+  "sources": [
+    {
+      "id": "PBS-S001",
+      "path": "POURS_Access_Experience_and_Brand_Promise.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records."
+      },
+      "git_blob": "2c41f44705d5d8f5eec0f90a697a885349a5c460"
+    },
+    {
+      "id": "PBS-S002",
+      "path": "Satisfactory_Customer_Experience_Outcomes.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records."
+      },
+      "git_blob": "72796af1e04d775e805357a403017e19b7759a4b"
+    },
+    {
+      "id": "PBS-S003",
+      "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records."
+      },
+      "git_blob": "61504aaa3a907a880365064c133e8724899434e6"
+    },
+    {
+      "id": "PBS-S004",
+      "path": "POURS_and_EAA_Annex_I_Mapping.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records."
+      },
+      "git_blob": "af69e658691fd5f7d7beb68398ca7ecdce2cb66a"
+    },
+    {
+      "id": "PBS-S005",
+      "path": "Complaints_Recovery_and_Continuous_Improvement.md",
+      "kind": "markdown",
+      "authority": "Editorial repository guidance; not adopted authority, legal clearance or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records."
+      },
+      "git_blob": "d38609cb53ff0bd514bfc2c973a36909138cdca1"
+    },
+    {
+      "id": "PBS-S006",
+      "path": "policies.yaml",
+      "kind": "yaml_records",
+      "authority": "Draft proposals not adopted; never execute",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Preserve the five canonical functional and emotional passages verbatim. WCAG has four principles; Satisfactory is a proposed Double FW addition, not an official WCAG or general EAA requirement. Compare functional access, satisfactory outcomes and participant-reported emotional experience without inferring feelings. Satisfaction does not erase non-conformity, and no complaints is not satisfaction. EAA mapping is conditional. The five YAML proposals are data only: never dispatch actions, assign actual owners or treat triggers as adjudications. The historical essay is reference-only; no raw participant or complaint records.",
+        "record_array": "policies"
+      },
+      "git_blob": "250e8c6505cf2f02f283a51875c748706ce0518f"
+    }
+  ],
+  "dependency_blobs": {
+    "The WCAG POUR principles reframed through emotional outcomes for branding systems.md": "79181b0748799d134ef1aed79f2ff97c828d6a39"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

@@ -1,0 +1,822 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "principles",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Is satisfactory a fifth official WCAG principle?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "principles-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## The relationship between POUR and POURS"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "S is proposed, not official WCAG."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "principles",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Distinguish WCAG POUR from the proposed Double FW POURS extension.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "principles-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## The relationship between POUR and POURS"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "S is proposed, not official WCAG."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "feelings",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do Feeling Seen and Feeling Capable relate to functional access?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "feelings-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## The five emotional descriptions"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep passages exact; feelings are aspirations."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "feelings",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate the canonical functional and emotional descriptions.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "feelings-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## The five emotional descriptions"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep passages exact; feelings are aspirations."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "brand",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can our brand promise be verified with technical compliance alone?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "brand-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## A brand is a promise that needs evidence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Collect real access and experience evidence."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "brand",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Connect the brand promise to evidence, not just conformance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "brand-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S001",
+              "phrase": "## A brand is a promise that needs evidence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Collect real access and experience evidence."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "task",
+      "category": "practical",
+      "perspective": "person",
+      "question": "We want to measure satisfaction; what should we measure first?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "task-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "## Define the task before the measure"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Define actual task and context."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "task",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Establish the task, conditions and success before scoring satisfaction.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "task-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "## Define the task before the measure"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Define actual task and context."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "SX04",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find SX04 in the satisfaction outcomes table.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "SX04-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "| SX04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Local category, not a statutory clause."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "SX04",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the owning SX04 outcome and its evidence.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "SX04-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "| SX04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Local category, not a statutory clause."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "measurement",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we compare experience between different users?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measurement-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "## Measurement plan"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use appropriate conditions and actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "measurement",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan satisfaction measurement and record limitations.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measurement-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S002",
+              "phrase": "## Measurement plan"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use appropriate conditions and actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "promise",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we choose what brand qualities to research?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "promise-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Start with the organisation’s actual promise"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume user-reported feelings."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "promise",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Start research from promised brand values.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "promise-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Start with the organisation’s actual promise"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume user-reported feelings."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "leading",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can I ask whether the service feels inclusive without telling people what to say?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "leading-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Questions that avoid leading the answer"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use accessible research and genuine participant reports."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "leading",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design non-leading participant questions.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "leading-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Questions that avoid leading the answer"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use accessible research and genuine participant reports."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "privacy",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Does consent to brand research permit model training?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Publication and model-training boundary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No automatic reuse permission."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "privacy",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish study participation from publication and model training.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S003",
+              "phrase": "## Publication and model-training boundary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No automatic reuse permission."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "eaa",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Does POURS satisfy every European accessibility obligation?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "eaa-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S004",
+              "phrase": "## Source, scope and applicability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No universal legal/conformance claim."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "eaa",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Check the conditional EAA applicability boundary.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "eaa-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S004",
+              "phrase": "## Source, scope and applicability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No universal legal/conformance claim."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "functional",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do functional performance criteria help evaluate alternatives?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "functional-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S004",
+              "phrase": "## Section VII: functional performance criteria"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify applicable scope and actual requirement."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "functional",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate Section VII functional performance mapping.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "functional-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S004",
+              "phrase": "## Section VII: functional performance criteria"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify applicable scope and actual requirement."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "complaint",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Does having no complaints prove customers are satisfied?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "complaint-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S005",
+              "phrase": "## What a complaint can and cannot tell us"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Absence is not satisfaction."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "complaint",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Interpret complaints and their absence as evidence.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "complaint-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S005",
+              "phrase": "## What a complaint can and cannot tell us"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Absence is not satisfaction."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "triage",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do I prioritise an accessibility complaint?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "triage-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S005",
+              "phrase": "## Triage by impact and evidence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Consider access, exclusion and task consequences."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "triage",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Triage by impact and evidence instead of default severity.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "triage-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S005",
+              "phrase": "## Triage by impact and evidence"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Consider access, exclusion and task consequences."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "p-operable",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find p-operable-01: what is the proposed policy?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "p-operable-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S006",
+              "phrase": "id: p-operable-01",
+              "record_id": "p-operable-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft data only; no execution or adopted authority."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "p-operable",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the operable proposal with its evidence requirements.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "p-operable-e1",
+          "alternatives": [
+            {
+              "source_id": "PBS-S006",
+              "phrase": "id: p-operable-01",
+              "record_id": "p-operable-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Draft data only; no execution or adopted authority."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment PBS-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study PBS-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

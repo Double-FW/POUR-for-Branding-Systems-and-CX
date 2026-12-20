@@ -1,0 +1,233 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+  "source_revision": "baa27a706145e443eb10b43c280fc587724f08c4",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 44,
+  "source_count": 6,
+  "char_count": {
+    "min": 390,
+    "median": 1030,
+    "max": 2334
+  },
+  "chunks_below_min": 1,
+  "chunks_above_max": 0,
+  "sources_without_frontmatter": 1,
+  "frontmatter_keys_seen": [
+    "language",
+    "license",
+    "status",
+    "title",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "version"
+  ],
+  "routing_rows": 5,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "PBS-S001",
+      "path": "POURS_Access_Experience_and_Brand_Promise.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "POURS: access, experience and the brand promise",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "POURS: access, experience and the brand promise",
+          "version": "2.0.0",
+          "status": "draft_for_review",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "PBS-S002",
+      "path": "Satisfactory_Customer_Experience_Outcomes.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Satisfactory: customer experience outcomes",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Satisfactory: customer experience outcomes",
+          "version": "2.0.0",
+          "status": "draft_for_review",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "PBS-S003",
+      "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Brand values and inclusive experience research",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Brand values and inclusive experience research",
+          "version": "2.0.0",
+          "status": "draft_for_review",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "PBS-S004",
+      "path": "POURS_and_EAA_Annex_I_Mapping.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "POURS and EAA Annex I: functional and emotional mapping",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "POURS and EAA Annex I: functional and emotional mapping",
+          "version": "2.0.0",
+          "status": "draft_for_review",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "PBS-S005",
+      "path": "Complaints_Recovery_and_Continuous_Improvement.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Complaints, recovery and continuous improvement",
+        "status": "draft_for_review",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Complaints, recovery and continuous improvement",
+          "version": "2.0.0",
+          "status": "draft_for_review",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "PBS-S006",
+      "path": "policies.yaml",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "Perceivable",
+        "status": "draft_proposals_not_adopted",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": "envelope.status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {
+            "version": "2.0.0",
+            "status": "draft_proposals_not_adopted",
+            "interpretation": {
+              "wcag_principles": 4,
+              "satisfactory": "proposed_Double_FW_extension_not_WCAG_or_general_EAA_requirement",
+              "evidence_lenses": [
+                "functional_access",
+                "satisfactory_outcomes",
+                "reported_emotional_and_brand_experience"
+              ],
+              "missing_evidence": "not_assessed_not_passed",
+              "actions": "proposal_data_only_never_execute",
+              "severity": "assess_per_case_from_harm_exclusion_task_impact_and_evidence",
+              "ownership": "role_labels_are_unconfirmed_proposals",
+              "privacy": "no_identifiable_participant_or_complaint_records_in_public_export",
+              "legal_mapping": "selective_conditional_not_conformity_assessment"
+            }
+          },
+          "record_authority": "unknown",
+          "ownership_status": "unknown"
+        }
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "988dfabae2872ee70a829bc7961912772008b15917c766ac6ed8a757da7994ed",
+      "bytes": 202970,
+      "records": 44
+    }
+  ],
+  "corpus_sha256": "988dfabae2872ee70a829bc7961912772008b15917c766ac6ed8a757da7994ed"
+}
