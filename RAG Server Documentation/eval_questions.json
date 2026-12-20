@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "qualification",
+      "question": "Is satisfactory a fifth official WCAG principle?",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## The relationship between POUR and POURS"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "S is proposed, not official WCAG."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "qualification",
+      "question": "Distinguish WCAG POUR from the proposed Double FW POURS extension.",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## The relationship between POUR and POURS"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "S is proposed, not official WCAG."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "How do Feeling Seen and Feeling Capable relate to functional access?",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## The five emotional descriptions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep passages exact; feelings are aspirations."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Locate the canonical functional and emotional descriptions.",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## The five emotional descriptions"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep passages exact; feelings are aspirations."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Can our brand promise be verified with technical compliance alone?",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## A brand is a promise that needs evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Collect real access and experience evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Connect the brand promise to evidence, not just conformance.",
+      "evidence": [
+        {
+          "source_id": "PBS-S001",
+          "phrase": "## A brand is a promise that needs evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Collect real access and experience evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "We want to measure satisfaction; what should we measure first?",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "## Define the task before the measure"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Define actual task and context."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Establish the task, conditions and success before scoring satisfaction.",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "## Define the task before the measure"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Define actual task and context."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "Find SX04 in the satisfaction outcomes table.",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "| SX04"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Local category, not a statutory clause."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Locate the owning SX04 outcome and its evidence.",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "| SX04"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Local category, not a statutory clause."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "How do we compare experience between different users?",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "## Measurement plan"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use appropriate conditions and actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Plan satisfaction measurement and record limitations.",
+      "evidence": [
+        {
+          "source_id": "PBS-S002",
+          "phrase": "## Measurement plan"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use appropriate conditions and actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "How do we choose what brand qualities to research?",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Start with the organisation’s actual promise"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume user-reported feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Start research from promised brand values.",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Start with the organisation’s actual promise"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume user-reported feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "How can I ask whether the service feels inclusive without telling people what to say?",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Questions that avoid leading the answer"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use accessible research and genuine participant reports."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Design non-leading participant questions.",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Questions that avoid leading the answer"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use accessible research and genuine participant reports."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Does consent to brand research permit model training?",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Publication and model-training boundary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No automatic reuse permission."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Distinguish study participation from publication and model training.",
+      "evidence": [
+        {
+          "source_id": "PBS-S003",
+          "phrase": "## Publication and model-training boundary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No automatic reuse permission."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "qualification",
+      "question": "Does POURS satisfy every European accessibility obligation?",
+      "evidence": [
+        {
+          "source_id": "PBS-S004",
+          "phrase": "## Source, scope and applicability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No universal legal/conformance claim."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "qualification",
+      "question": "Check the conditional EAA applicability boundary.",
+      "evidence": [
+        {
+          "source_id": "PBS-S004",
+          "phrase": "## Source, scope and applicability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No universal legal/conformance claim."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "How do functional performance criteria help evaluate alternatives?",
+      "evidence": [
+        {
+          "source_id": "PBS-S004",
+          "phrase": "## Section VII: functional performance criteria"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify applicable scope and actual requirement."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Locate Section VII functional performance mapping.",
+      "evidence": [
+        {
+          "source_id": "PBS-S004",
+          "phrase": "## Section VII: functional performance criteria"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify applicable scope and actual requirement."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "qualification",
+      "question": "Does having no complaints prove customers are satisfied?",
+      "evidence": [
+        {
+          "source_id": "PBS-S005",
+          "phrase": "## What a complaint can and cannot tell us"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Absence is not satisfaction."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "qualification",
+      "question": "Interpret complaints and their absence as evidence.",
+      "evidence": [
+        {
+          "source_id": "PBS-S005",
+          "phrase": "## What a complaint can and cannot tell us"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Absence is not satisfaction."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "How do I prioritise an accessibility complaint?",
+      "evidence": [
+        {
+          "source_id": "PBS-S005",
+          "phrase": "## Triage by impact and evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Consider access, exclusion and task consequences."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Triage by impact and evidence instead of default severity.",
+      "evidence": [
+        {
+          "source_id": "PBS-S005",
+          "phrase": "## Triage by impact and evidence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Consider access, exclusion and task consequences."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Find p-operable-01: what is the proposed policy?",
+      "evidence": [
+        {
+          "source_id": "PBS-S006",
+          "phrase": "id: p-operable-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft data only; no execution or adopted authority."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Locate the operable proposal with its evidence requirements.",
+      "evidence": [
+        {
+          "source_id": "PBS-S006",
+          "phrase": "id: p-operable-01"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Draft data only; no execution or adopted authority."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment PBS-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "PBS-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study PBS-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "PBS-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
