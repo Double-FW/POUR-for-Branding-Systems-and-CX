@@ -46,9 +46,11 @@ The five guides and policy changes are draft proposals for review. They require 
 
 Double FW’s original material is under the [MIT licence](LICENSE). Retain its copyright and permission notice when distributing copies or substantial portions. Linked external sources keep their own terms. [CHANGELOG.md](CHANGELOG.md) records this update.
 
-## About the author
+## About the authors
 
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
+
+Michael Mathews co-founded Accessible Thinking to bridge accessibility in education and employment with the parallel AI conversation. Originally an accredited teacher, he spent over a decade at the BBC—spanning Senior Software Engineer, Senior Research Engineer in Accessibility, and BBC Academy roles—where he oversaw the Technical Accessibility Guidelines for the BBC UX&D Design System. He brings that same hands-on technical and educational depth to his training work, including teaching accessibility apprenticeships that build lasting capability within teams.
 
 ## About Double FW Ltd
 
